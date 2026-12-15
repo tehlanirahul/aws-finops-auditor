@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aws-finops-auditor"
+version = "0.1.0"
+description = "Offline FinOps analysis of exported AWS cost and inventory data"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Rahul Tehlani" }]
+keywords = ["aws", "finops", "cost-optimization", "cloud"]
+
+[project.scripts]
+aws-finops-auditor = "aws_finops_auditor.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

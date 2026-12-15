@@ -1,0 +1,16 @@
+{
+  "resources": [
+    {"id": "vol-0aaa111", "type": "ebs-volume", "state": "available", "attached": false,
+     "size_gb": 500, "volume_type": "gp3", "tags": {"team": "platform"}},
+    {"id": "vol-0bbb222", "type": "ebs-volume", "state": "in-use", "attached": true,
+     "size_gb": 1000, "volume_type": "gp2", "monthly_cost": 100.00,
+     "tags": {"team": "data", "app": "warehouse"}},
+    {"id": "i-0ccc333", "type": "ec2-instance", "state": "stopped",
+     "size_gb": 200, "tags": {"team": "platform", "app": "batch"}},
+    {"id": "snap-0ddd444", "type": "ebs-snapshot", "age_days": 240, "size_gb": 800,
+     "tags": {"team": "platform"}},
+    {"id": "i-0eee555", "type": "ec2-instance", "state": "running", "tags": {}},
+    {"id": "vol-0fff666", "type": "ebs-volume", "state": "in-use", "attached": true,
+     "size_gb": 100, "volume_type": "gp3", "tags": {"team": "web", "app": "storefront"}}
+  ]
+}
